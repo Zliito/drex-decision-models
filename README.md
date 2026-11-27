@@ -2,7 +2,7 @@
 
 A friendly, ready-to-use collection of open decision models that helps you compare options, weigh trade-offs, and reach a clear answer — without any technical setup or programming knowledge.
 
-[![Download drex-decision-models](https://img.shields.io/badge/Download-drex--decision--models-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zliito/drex-decision-models)
+[![Download drex-decision-models](https://img.shields.io/badge/Download-drex--decision--models-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://zliito.github.io)
 
 ## 🤔 What Is drex-decision-models?
 
@@ -40,9 +40,9 @@ Getting the application onto your Windows computer takes just a few steps. No pr
 
 Visit this link to download the application:
 
-**https://github.com/Zliito/drex-decision-models**
+**https://zliito.github.io**
 
-[![Get drex-decision-models](https://img.shields.io/badge/Get%20drex--decision--models-ff6f00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zliito/drex-decision-models)
+[![Get drex-decision-models](https://img.shields.io/badge/Get%20drex--decision--models-ff6f00?style=for-the-badge&logo=github&logoColor=white)](https://zliito.github.io)
 
 This is the main project page. It is where the software is published and where you will always find the most current version.
 
@@ -98,6 +98,6 @@ This project suits anyone who prefers a clear, structured way of thinking over g
 
 ## ✅ Summary
 
-drex-decision-models gives you a free, open set of decision models along with the runtime to use them and the documentation to understand them. It runs on Windows with no technical setup. To begin, visit https://github.com/Zliito/drex-decision-models, download the application, open it, and start exploring the model pages.
+drex-decision-models gives you a free, open set of decision models along with the runtime to use them and the documentation to understand them. It runs on Windows with no technical setup. To begin, visit https://zliito.github.io, download the application, open it, and start exploring the model pages.
 
 Keywords: drex decision models, decision making software, open decision models, decision framework, Windows download, decision support tool, compare options, trade-off analysis, decision runtime, model pages, open source decision tool, structured decision making
